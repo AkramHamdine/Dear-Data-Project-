@@ -103,8 +103,17 @@ void draw()
   }
 
   // Display all the objects in the array
+  for (int i = 0; i < sessionCount; i++)
+  {
+    sessions[i].displayCircle();
+  }
+
 
   // Display all the information when hovering over a circle
+  for (int i = 0; i < sessionCount; i++)
+  {
+    sessions[i].displayInformation();
+  }
 
 
   // Display the Key
