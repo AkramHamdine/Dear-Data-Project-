@@ -55,7 +55,7 @@ void draw()
 
   text("100 STUDY SESSIONS   |   EXPLORING MY STUDY HABITS", width/2, 70);
 
-  // Colums
+  // Columns
 
   noStroke();
 
