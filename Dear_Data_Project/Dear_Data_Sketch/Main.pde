@@ -151,21 +151,111 @@ float timePosition(String time)
 
 // Key(Legend)
 
+
 void drawKey()
 {
   fill(0);
   textAlign(LEFT);
   textSize(12);
 
-  text("HOW TO UNDERSTAND THE DATA: ", 30, 675);
+  text("HOW TO UNDERSTAND THE DATA:", 30, 663);
 
-  textSize(10);
-  fill(80);
+  textSize(9);
+  fill(0);
 
-  text("Circle size = Duration of Revision", 30, 690);
-  text("Circle number = Focus level / 5", 30, 705);
-  text("Fill colour = Distraction Type", 200, 690);
-  text("Outline colour = Study Location", 200, 705);
-  text("Vertical = Session Number", 370, 690);
-  text("Horizontal = Time of Day", 370, 705);
+  text("FILL COLOUR = DISTRACTION:", 30, 680);
+
+
+  // Noise
+  fill(230, 57, 70);
+  noStroke();
+  ellipse(205, 677, 12, 12);
+  fill(0);
+  text("NOISE", 215, 681);
+
+
+  // Phone
+  fill(145, 70, 216);
+  ellipse(270, 677, 12, 12);
+  fill(0);
+  text("PHONE", 280, 681);
+
+
+  // People
+  fill(40, 120, 208);
+  ellipse(340, 677, 12, 12);
+  fill(0);
+  text("PEOPLE", 350, 681);
+
+
+  // Fatigue
+  fill(67, 187, 217);
+  ellipse(415, 677, 12, 12);
+  fill(0);
+  text("FATIGUE", 425, 681);
+
+
+  // Food
+  fill(232, 67, 147);
+  ellipse(500, 677, 12, 12);
+  fill(0);
+  text("FOOD", 510, 681);
+
+
+  // None
+  fill(201, 206, 214);
+  ellipse(560, 677, 12, 12);
+  fill(0);
+  text("NONE", 570, 681);
+
+
+  text("OUTLINE COLOUR = LOCATION:", 30, 704);
+
+
+  // Home
+  fill(240);
+  stroke(23, 107, 58);
+  strokeWeight(3);
+  ellipse(210, 700, 13, 13);
+  fill(0);
+  noStroke();
+  text("HOME", 222, 704);
+
+
+  // University Library
+  fill(240);
+  stroke(36, 59, 115);
+  strokeWeight(3);
+  ellipse(280, 700, 13, 13);
+  fill(0);
+  noStroke();
+  text("UNI LIBRARY", 292, 704);
+
+
+  // Gails
+  fill(240);
+  stroke(0, 124, 120);
+  strokeWeight(3);
+  ellipse(395, 700, 13, 13);
+  fill(0);
+  noStroke();
+  text("GAILS", 407, 704);
+
+
+  // Starbucks
+  fill(240);
+  stroke(37, 37, 37);
+  strokeWeight(3);
+  ellipse(465, 700, 13, 13);
+  fill(0);
+  noStroke();
+  text("STARBUCKS", 477, 704);
+
+
+  fill(0);
+  text("Circle size = Duration", 650, 677);
+  text("Number = Focus level / 5", 650, 693);
+
+  text("Vertical = Session number", 850, 677);
+  text("Horizontal = Time of day", 850, 693);
 }

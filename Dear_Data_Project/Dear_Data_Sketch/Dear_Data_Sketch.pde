@@ -60,46 +60,49 @@ class StudySession
   //______________________________________________________
   // Distraction Colours
 
+
   color distractionColor()
   {
     if (distraction.equals("NOISE"))
     {
-      return color(230, 35, 50);    // Red
+      return color(230, 57, 70);       // Red
     } else if (distraction.equals("PHONE"))
     {
-      return color(135, 65, 215);   // Purple
+      return color(145, 70, 216);      // Purple
     } else if (distraction.equals("PEOPLE"))
     {
-      return color(35, 60, 100);    // Dark Blue
+      return color(40, 120, 208);      // Blue
     } else if (distraction.equals("FATIGUE"))
     {
-      return color(60, 175, 230);   // Light Blue
-    } else if (distraction.equals("FOOD"))   
+      return color(67, 187, 217);      // Sky Blue
+    } else if (distraction.equals("FOOD"))
     {
-      return color(235, 85, 160);   // Pink
+      return color(232, 67, 147);      // Pink
     } else
     {
-      return color(150, 150, 150);   // Grey (NONE)
+      return color(201, 206, 214);     // Grey (NONE)
     }
   }
 
+
   //______________________________________________________
   // Location Colours
+
 
   color locationColor()
   {
     if (location.equals("HOME"))
     {
-      return color(0, 150, 70);   // Green
+      return color(23, 107, 58);       // Dark Green
     } else if (location.equals("UNI LIBRARY"))
     {
-      return color(190, 90, 0);   // Dark Orange
+      return color(36, 59, 115);       // Navy Blue
     } else if (location.equals("GAILS"))
     {
-      return color(0, 150, 190);   // Cyan
+      return color(0, 124, 120);       // Dark Green/Blue
     } else
     {
-      return color(0, 0, 0);   // Black (STARBUCKS)
+      return color(37, 37, 37);        // Charcoal (STARBUCKS)
     }
   }
 
@@ -148,9 +151,9 @@ class StudySession
 
       text("Focus: " + focus + "/5",
         infoBoxX + 10, infoBoxY + 114);
-        
+
       text("Time of Day: " + time_of_day,
-        infoBoxX + 10, infoBoxY + 130);  
+        infoBoxX + 10, infoBoxY + 130);
     }
   }
 }
