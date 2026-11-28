@@ -5,7 +5,7 @@ My project, INSIDE MY STUDY HABITS, explores my personal study habits through 10
 Each circle represents one study session, with different visual features encoding the collected data:
 
 Vertical Position = Session number, from 1 to 100.
-Horizontal Position = Time of day (morning, afternoon, evening, or combinations of these).
+Horizontal Position = Time of day (Morning, Afternoon, Evening, or Combinations of these).
 Circle Size = Duration of revision in hours.
 Circle Fill Color = Type of distraction experienced.
 Circle Outline Color = Study location.
