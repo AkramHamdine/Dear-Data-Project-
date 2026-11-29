@@ -2,8 +2,8 @@ Topic and Progress for Dear Data Project:
 GitHub project: [https://github.com/AkramHamdine/Dear-Data-Project-/tree/main/Dear_Data_Project]
 
 My project, INSIDE MY STUDY HABITS, explores my personal study habits through 100 recorded study sessions. I collected information about the day, subject, duration of revision, study location, time of day, distractions experienced, and focus level out of 5. I created a data visualization in Processing using a Study Session class and individual objects to represent each study session.
-Each circle represents one study session, with different visual features encoding the collected data:
 
+Each circle represents one study session, with different visual features encoding the collected data:
 Vertical Position = Session number, from 1 to 100.
 Horizontal Position = Time of day (Morning, Afternoon, Evening, or Combinations of these).
 Circle Size = Duration of revision in hours.
