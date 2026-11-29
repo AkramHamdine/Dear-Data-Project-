@@ -6,7 +6,7 @@
 // Color of Circle = Distraction Type
 // Circle Outline = Location
 // Number in Circle = Focus Level
-// Label = Subject
+// Tooltip = Additional Study Information (Including Subject)
 
 
 class StudySession
@@ -37,7 +37,7 @@ class StudySession
 
   void displayCircle()
   {
-    float circleSize = 6 + duration * 1.5;
+    circleSize = 6 + duration * 1.5;
 
     fill(distractionColor());
 
@@ -52,14 +52,14 @@ class StudySession
     noStroke();
 
     textAlign(CENTER, CENTER);
-    textSize(7);
+    textSize(8);
 
     text(focus, x, y);
   }
 
+
   //______________________________________________________
   // Distraction Colours
-
 
   color distractionColor()
   {
@@ -88,7 +88,6 @@ class StudySession
   //______________________________________________________
   // Location Colours
 
-
   color locationColor()
   {
     if (location.equals("HOME"))
@@ -112,7 +111,6 @@ class StudySession
 
   void displayInformation()
   {
-    float circleSize = 6 + duration * 1.5;
     float distance = dist(mouseX, mouseY, x, y);
 
     if (distance < circleSize / 2 + 3)
@@ -129,7 +127,7 @@ class StudySession
       // Tooltip Text
       fill(255);
       textAlign(LEFT);
-      textSize(15);
+      textSize(13);
 
       text("SESSION: " + sessionNumber,
         infoBoxX + 10, infoBoxY + 18);
@@ -140,7 +138,7 @@ class StudySession
       text("Subject: " + subject,
         infoBoxX + 10, infoBoxY + 50);
 
-      text("Duration: " + duration + " hours",
+      text("Duration: " + duration + " Hours",
         infoBoxX + 10, infoBoxY + 66);
 
       text("Distraction: " + distraction,

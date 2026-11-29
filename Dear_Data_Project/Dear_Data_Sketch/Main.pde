@@ -55,8 +55,9 @@ void draw()
 
   text("100 STUDY SESSIONS   |   EXPLORING MY STUDY HABITS", width/2, 70);
 
-  // Columns
 
+  // Columns
+  
   noStroke();
 
   fill(245, 235, 220);
@@ -67,6 +68,7 @@ void draw()
 
   fill(240, 232, 245);
   rect(700, 95, 300, 550);
+
 
   // Time of Day Labels
 
@@ -85,9 +87,11 @@ void draw()
 
   for (int i = 0; i < sessionCount; i++)
   {
-    if ((i + 1) % 10 == 0 || i == 0)
+    if (sessions[i].sessionNumber % 10 == 0 ||
+      sessions[i].sessionNumber == 1)
     {
-      text("SESSION: " + sessions[i].sessionNumber, 80, sessions[i].y + 15);
+      text("SESSION: " + sessions[i].sessionNumber,
+        80, sessions[i].y + 15);
     }
   }
 
@@ -150,7 +154,6 @@ float timePosition(String time)
 
 
 // Key(Legend)
-
 
 void drawKey()
 {
@@ -216,7 +219,7 @@ void drawKey()
   fill(240);
   stroke(23, 107, 58);
   strokeWeight(3);
-  ellipse(210, 700, 13, 13);
+  ellipse(210, 700, 15, 15);
   fill(0);
   noStroke();
   text("HOME", 222, 704);
@@ -226,7 +229,7 @@ void drawKey()
   fill(240);
   stroke(36, 59, 115);
   strokeWeight(3);
-  ellipse(280, 700, 13, 13);
+  ellipse(280, 700, 15, 15);
   fill(0);
   noStroke();
   text("UNI LIBRARY", 292, 704);
@@ -236,7 +239,7 @@ void drawKey()
   fill(240);
   stroke(0, 124, 120);
   strokeWeight(3);
-  ellipse(395, 700, 13, 13);
+  ellipse(395, 700, 15, 15);
   fill(0);
   noStroke();
   text("GAILS", 407, 704);
@@ -246,7 +249,7 @@ void drawKey()
   fill(240);
   stroke(37, 37, 37);
   strokeWeight(3);
-  ellipse(465, 700, 13, 13);
+  ellipse(465, 700, 15, 15);
   fill(0);
   noStroke();
   text("STARBUCKS", 477, 704);
@@ -254,7 +257,7 @@ void drawKey()
 
   fill(0);
   text("Circle size = Duration", 650, 677);
-  text("Number = Focus level / 5", 650, 693);
+  text("Number = Focus level (Out of 5)", 650, 693);
 
   text("Vertical = Session number", 850, 677);
   text("Horizontal = Time of day", 850, 693);
